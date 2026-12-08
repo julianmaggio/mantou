@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "es2022",
+    "lib": ["ES2022"],
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true
+  },
+  "files": [],
+  "references": [
+    { "path": "./core/tsconfig/app.json" },
+    { "path": "./core/tsconfig/server.json" },
+    { "path": "./core/tsconfig/node.json" },
+    { "path": "./core/tsconfig/test.json" }
+  ]
+}

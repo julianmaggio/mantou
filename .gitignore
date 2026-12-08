@@ -1,0 +1,23 @@
+# Logs
+logs
+*.log
+
+# Dependencies & Build Output
+node_modules
+dist
+dist-ssr
+template/bun.lock
+
+# Environment & Deployment
+.env
+.env.*
+!.env.example
+*.local
+.vercel
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.sw?

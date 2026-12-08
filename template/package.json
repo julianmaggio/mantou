@@ -1,0 +1,43 @@
+{
+  "name": "mantou-app",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:frontend": "vite",
+    "dev:backend": "bun --watch core/server/dev.ts",
+    "dev": "bun core/scripts/dev.ts",
+    "start": "bun core/server/start.ts",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b",
+    "lint": "oxlint",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
+    "test": "bun test",
+    "check": "bun run typecheck && bun run lint && bun run format:check && bun test",
+    "mantou:update": "bunx github:julianmaggio/mantou update",
+    "mantou:status": "bunx github:julianmaggio/mantou status"
+  },
+  "dependencies": {
+    "@elysia/openapi": "^1.4.15",
+    "@elysiajs/cors": "^1.4.3",
+    "@elysiajs/eden": "^1.4.9",
+    "elysia": "^1.4.29",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "react-router": "^8.5.3"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.14",
+    "@types/node": "^26.2.0",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.4",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.75.0",
+    "sass": "^1.102.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.2.0"
+  }
+}

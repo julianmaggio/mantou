@@ -1,0 +1,28 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["react", "typescript", "oxc"],
+  "ignorePatterns": ["node_modules", "dist", "dist-ssr"],
+  "categories": {
+    "correctness": "error",
+    "suspicious": "warn"
+  },
+  "rules": {
+    "react/react-in-jsx-scope": "off",
+    "react/rules-of-hooks": "error",
+    "react/only-export-components": [
+      "warn",
+      {
+        "allowConstantExport": true,
+        "allowExportNames": [
+          "meta",
+          "metadata",
+          "generateMetadata",
+          "loader",
+          "action",
+          "prerender"
+        ]
+      }
+    ],
+    "typescript/no-explicit-any": "error"
+  }
+}
